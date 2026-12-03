@@ -28,6 +28,14 @@
 
 ---
 
+## 🏅 Certifications
+
+[<img src="cisco-intro-to-cybersecurity-badge.jpg" alt="Cisco Introduction to Cybersecurity Verified badge" width="150">](cisco-introduction-to-cybersecurity-certificate.pdf)
+
+- **Introduction to Cybersecurity** — Cisco Networking Academy, Dec 2026 — [View Certificate](cisco-introduction-to-cybersecurity-certificate.pdf)
+
+---
+
 ## 🚀 Projects
 
 - **Personal Developer Portfolio** — my web portfolio, built with Vite and deployed on Cloudflare Pages

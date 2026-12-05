@@ -32,6 +32,7 @@
 
 [<img src="cisco-intro-to-cybersecurity-badge.jpg" alt="Cisco Introduction to Cybersecurity Verified badge" width="150">](cisco-introduction-to-cybersecurity-certificate.pdf)
 
+- **CyberSavvy: Navigating Linux & Essential CyberSecurity** — UrduCourses, 5 Dec 2026 — 8 modules, 7 hours — Credential ID ef6d316b797534e6 — [Verify Certificate](https://cst.urducourses.pk/tutor-certificate?cert_hash=ef6d316b797534e6)
 - **Introduction to Cybersecurity** — Cisco Networking Academy, Dec 2026 — [View Certificate](cisco-introduction-to-cybersecurity-certificate.pdf)
 
 ---
